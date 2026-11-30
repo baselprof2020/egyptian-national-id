@@ -1,5 +1,9 @@
 # egyptian-national-id
 
+[![tests](https://github.com/baselprof2020/egyptian-national-id/actions/workflows/tests.yml/badge.svg)](https://github.com/baselprof2020/egyptian-national-id/actions)
+[![PyPI version](https://img.shields.io/pypi/v/egyptian-national-id.svg)](https://pypi.org/project/egyptian-national-id/)
+[![Python versions](https://img.shields.io/pypi/pyversions/egyptian-national-id.svg)](https://pypi.org/project/egyptian-national-id/)
+
 Parse and validate Egyptian national ID numbers (الرقم القومي) in Python —
 **fully local, offline, and with zero runtime dependencies**.
 
