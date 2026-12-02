@@ -1,3 +1,7 @@
+<p align="center">
+    <img src="logo.webp" width="200" alt="egyptian-national-id logo">
+</p>
+
 # egyptian-national-id — مكتبة الرقم القومي المصري
 
 [![tests](https://github.com/baselprof2020/egyptian-national-id/actions/workflows/tests.yml/badge.svg)](https://github.com/baselprof2020/egyptian-national-id/actions)
