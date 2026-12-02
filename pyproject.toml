@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "egyptian-national-id"
-version = "0.1.0"
+version = "0.1.1"
 description = "Parse and validate Egyptian national ID numbers — fully local, offline, zero dependencies"
 readme = "README.md"
 requires-python = ">=3.9"
@@ -20,15 +20,17 @@ keywords = [
     "arabic",
 ]
 classifiers = [
-    "Development Status :: 3 - Alpha",
+    "Development Status :: 4 - Beta",
     "Intended Audience :: Developers",
     "License :: OSI Approved :: MIT License",
+    "Natural Language :: Arabic",
     "Operating System :: OS Independent",
     "Programming Language :: Python :: 3",
     "Programming Language :: Python :: 3.9",
     "Programming Language :: Python :: 3.10",
     "Programming Language :: Python :: 3.11",
     "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
     "Topic :: Software Development :: Libraries :: Python Modules",
     "Typing :: Typed",
 ]
@@ -38,6 +40,7 @@ dependencies = []
 Homepage = "https://github.com/baselprof2020/egyptian-national-id"
 Repository = "https://github.com/baselprof2020/egyptian-national-id"
 Issues = "https://github.com/baselprof2020/egyptian-national-id/issues"
+Changelog = "https://github.com/baselprof2020/egyptian-national-id/blob/main/CHANGELOG.md"
 
 [project.scripts]
 egyptian-national-id = "egyptian_national_id.cli:main"
